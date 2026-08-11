@@ -1,0 +1,7 @@
+marks = [ 80 , 90 , 67 , 55]
+
+sum = marks[1] + marks [2]
+print (sum)
+
+diff = marks[0]- sum
+print (diff)
