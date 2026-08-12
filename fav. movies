@@ -1,0 +1,6 @@
+print('Welcome to your favourite movie and get their list')
+movie = []
+movie.append (input('Enter your 1st movie = '))
+movie.append (input('Enter your 2nd movie = '))
+movie.append (input('Enter your 3rd movie = '))
+print(movie)
