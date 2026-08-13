@@ -1,0 +1,13 @@
+#============================================================
+# PALINDROME CHECKER 
+#============================================================
+
+print('Welcome to Palindrome Checker ')
+p = []
+m = input('enter your word = ')
+ 
+j = p.reverse()
+if j==m:
+    print('Its a Palindrome ')
+else:
+    print('Its not a palindrome')
