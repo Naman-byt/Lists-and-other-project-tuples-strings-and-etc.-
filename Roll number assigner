@@ -1,0 +1,14 @@
+#========================================================
+#= ROLL NUMBER ASSIGNER =================================
+#========================================================
+
+print("Let's check your roll number")
+
+
+s1 = input('Enter First student name = ')
+s2 = input('Enter second student name = ')
+s3 = input('Enter Third student name = ')
+r = [s1,s2,s3]
+
+r.sort()
+print(r)
