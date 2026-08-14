@@ -1,0 +1,13 @@
+#=======================================================
+#=== Favourite Songs List ===============================
+#=======================================================
+
+print("Let we know your Dream car collection ")
+
+o = input("Enter Your 1st Favourite song = ")
+s = input("Enter Your 2nd Favourite song = ")
+t = input("Enter Your 3rd Favourite song = ")
+
+c = [o,s,t]
+print("Hence your favourite songs  is = ",c)
+
