@@ -1,0 +1,20 @@
+info = {
+    "name": "naman",
+    "class ": "ixc",
+    "Roll no.": "32",
+    "school": "VMPS",
+    'subjects': {
+        'maths': 70,
+        'science':{
+            'phy': 67,
+            'chem': 56,
+            'bio': 89,
+        },
+        'english': 78,
+    }
+}
+print(info["name"]) 
+print(info) 
+
+info['name'] = 'grover'
+print(info['subjects']['science']['phy'])
