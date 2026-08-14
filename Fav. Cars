@@ -1,0 +1,13 @@
+#=======================================================
+#=== Favourite Cars List ===============================
+#=======================================================
+
+print("Let we know your Dream car collection ")
+
+o = input("Enter Your 1st Dream car = ")
+s = input("Enter Your 2nd Dream car = ")
+t = input("Enter Your 3rd Dream car = ")
+
+c = [o,s,t]
+print("Hence your favourite cars is = ",c)
+
