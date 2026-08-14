@@ -1,0 +1,10 @@
+print("Check your index of names  ")
+a = input('Enter your first name = ')
+b = input('Enter your second name = ')
+c = input ('Enter your third name = ')
+print("Your list is = ", [a,b,c])
+name = (a,b,c)
+print(name)
+
+u1 = int(input("Enter your index number "))
+print(name[u1])
