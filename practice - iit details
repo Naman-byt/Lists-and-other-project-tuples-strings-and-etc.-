@@ -1,0 +1,17 @@
+#============================
+#IIT DELHI STUDENTS DETAILS==
+#============================
+
+#Formatt = [student id , name , grade]
+s1 = [12,"naman", "A"]
+s2 = [13, "mukesh ", 'A']
+s3 = [14, 'arpit','B']
+
+print('-----------student profile------------')
+print('student 1 = ',s1)
+print('student 2 = ',s2)
+print('student 3 = ',s3)
+st1 = ('Updated marks A2')
+print(s1,st1)
+print(type(st1))
+
