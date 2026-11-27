@@ -1,0 +1,25 @@
+print("-- Welcome to our basic first chatbot --")
+
+print("-- Types of Questions you can ask from the following ")
+q = 'How are you ?'
+n = "What's the capital of India"
+s ="what's your name"
+l ="What's your favourite color"
+print("Here are series of questions you can ask :- ", "also remember python is case sensitive so write everyting same as given " )
+
+print(q)
+print(n)
+print(s)
+print(l)
+r = str(input('Are you ready (y/n) - '))
+v = str(input('Enter your question '))
+if v == q:
+    print('I am Fit & Fantastic ')
+elif v == n:
+    print("Delhi")
+elif v == s:
+    print("Naman Grover ")
+elif v == l:
+    print('Blue')
+else:
+    print('Try Again (may be its case sensitive mistake)')
